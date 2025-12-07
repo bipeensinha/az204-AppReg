@@ -1,0 +1,4 @@
+manager Phone :9989768678
+SQL Server : 10.0.0.1
+comamnd
+
